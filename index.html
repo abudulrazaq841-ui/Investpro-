@@ -47,6 +47,8 @@ content="InvestPro Official Logo">
 
 <link rel="apple-touch-icon"
       href="images/investpro-icon.png">
+      <link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#0b1324">
 </head>
 <a href="index.html" class="logo">
         <img src="images/logo.svg"
@@ -175,5 +177,6 @@ let c=0, t=document.getElementById('count1');
 let iv=setInterval(()=>{c+=1; if(c>=24){c=24;clearInterval(iv)} t.innerText=c;},40);
 window.addEventListener('scroll',()=>{document.getElementById('navbar').classList.toggle('scrolled',window.scrollY>20)});
 </script>
+<script src="js/install.js"></script>
 </body>
 </html>
