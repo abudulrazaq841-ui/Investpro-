@@ -102,11 +102,12 @@
     </div>
   </div>
 </div>
+<footer><h3>Agree to our <a </h3></footer>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script src="js/Supabase.js"></script>
 <script>
-const RISK_TEXT = "⚠️ Risk Disclosure: All investments involve risk. Returns are not guaranteed and capital is at risk.";
+const RISK_TEXT = "⚠️ Risk Disclosure: All investments involve risk. 🔞 make sure you agree to our term & privacy.";
 document.getElementById("riskBox").textContent = RISK_TEXT;
 
 // EDIT: keep demo details only, not a real bank account, while this is a demo
@@ -326,7 +327,7 @@ function updatePreview() {
   const amt = Number(document.getElementById("pmAmount").value);
   const box = document.getElementById("pmPreview");
   if (!(amt > 0)) { box.textContent = "Enter an amount to see your total."; return; }
-  const total = amt * (1 + Number(activePlan.return_rate) / 100);
+  const total = amt * (1 + Number(activePlan.return_rate) / 200);
   box.textContent =
     `investment total after ${activePlan.duration_days} days: ${naira(total)} ` +
     `(profit ${naira(total - amt)})`;

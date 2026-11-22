@@ -641,7 +641,7 @@ async function submitDemoWithdrawal(event) {
     button.textContent = "Processing...";
 
     message.textContent =
-        "Creating demo withdrawal...";
+        "Creating investment withdrawal...";
 
     const {
         data,
@@ -664,7 +664,7 @@ async function submitDemoWithdrawal(event) {
         );
 
         message.textContent =
-            "Unable to create demo withdrawal.";
+            "Unable to create investment withdrawal.";
 
         button.disabled = false;
         button.textContent =
@@ -681,13 +681,13 @@ async function submitDemoWithdrawal(event) {
 
         button.disabled = false;
         button.textContent =
-            "💸 Request Demo Withdrawal";
+            "💸 Requeste Withdrawal";
 
         return;
     }
 
     message.textContent =
-        "✅ Demo withdrawal requested successfully.";
+        "✅  withdrawal requested successfully.";
 
     amountInput.value = "";
     bankInput.value = "";
@@ -696,7 +696,7 @@ async function submitDemoWithdrawal(event) {
 
     button.disabled = false;
     button.textContent =
-        "💸 Request Demo Withdrawal";
+        "💸 Request  Withdrawal";
 
     // Update displayed balance
     const balanceElement =
