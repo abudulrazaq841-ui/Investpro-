@@ -1848,7 +1848,7 @@ a{color:#f59e0b}
 }
 
 body{overflow-x:hidden}
-img{max-width:100%;height:auto}
+img{max-width:200%;height:auto}
 
 /* header wraps instead of overflowing */
 header{flex-wrap:wrap;gap:8px 16px}
@@ -2124,3 +2124,80 @@ img,svg,video{max-width:100%;height:auto}
 .ins-text{margin:0 0 14px;font-size:14px;line-height:1.5;color:#9aa4b2}
 .ins-btn{width:100%;min-height:50px;border:0;border-radius:999px;font-size:17px;font-weight:700;background:linear-gradient(90deg,#fbbf24,#f59e0b);color:#111;cursor:pointer}
 .ins-later{margin-top:10px;background:none;border:0;color:#9aa4b2;font-size:14px;cursor:pointer}
+
+/* INVESTPRO COMPACT DEMO NOTIFICATION */
+
+.demo-activity-popup {
+    position: fixed;
+    top: 12px;
+    left: 50%;
+    z-index: 99999;
+
+    width: 230px;
+    max-width: calc(100% - 24px);
+    box-sizing: border-box;
+
+    padding: 10px 12px;
+
+    background: #101a30;
+    border: 1px solid #263650;
+    border-radius: 18px;
+
+    color: #f8fafc;
+    font-family: Arial, sans-serif;
+    text-align: center;
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translate(-50%, -10px);
+
+    transition: all 0.35s ease;
+}
+
+.demo-activity-popup.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translate(-50%, 0);
+}
+
+.demo-activity-label {
+    color: #22c55e;
+    font-size: 9px;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+.demo-activity-content strong {
+    display: block;
+    font-size: 13px;
+    color: #ffffff;
+}
+
+.demo-activity-content p {
+    margin: 4px 0;
+    font-size: 11px;
+    color: #cbd5e1;
+}
+
+.demo-activity-content span {
+    display: block;
+    color: #60a5fa;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+.demo-activity-popup small {
+    display: block;
+    margin-top: 5px;
+    color: #94a3b8;
+    font-size: 8px;
+}
+
+@media (max-width: 480px) {
+    .demo-activity-popup {
+        width: 220px;
+        top: 10px;
+    }
+}

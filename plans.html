@@ -21,7 +21,10 @@
 <meta name="theme-color" content="#0b1324">
 
 </head>
-<body>
+<body style="width: 100%;
+max-width: 1250px;
+margin: 0 auto;
+padding: 35px 4%"
 
 <header>
  <a href="index.html" class="logo">
@@ -36,7 +39,7 @@
 </header>
 
 <div class="pl-wrap">
-  <a class="pl-back" href="dashboard.html">← Dashboard</a>
+  <a class="pl-back">
   <h2 class="pl-title">Investment Plans</h2>
   <p class="pl-sub">Choose a plan that fits your budget. <strong>10% fees will be charged when you deposit with flutterWave but 0% fees will be charge when you deposit with bank transfer</strong></p>
   
@@ -104,12 +107,12 @@
     </div>
   </div>
 </div>
-<footer><h3>Agree to our <a </h3></footer>
+<footer>Agree to our <a href="terms.html"> terms and <a href="policy.html"> privacy</a></footer>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script src="js/Supabase.js"></script>
 <script>
-const RISK_TEXT = "⚠️ Risk Disclosure: All investments involve risk. 🔞 make sure you agree to our term & privacy.";
+const RISK_TEXT = "⚠️ Ensure that you are under 18 🔞 make sure you agree to our term & privacy.";
 document.getElementById("riskBox").textContent = RISK_TEXT;
 
 // EDIT: keep demo details only, not a real bank account, while this is a demo
@@ -424,5 +427,6 @@ document.getElementById("logoutBtn")?.addEventListener("click", async (e) => {
 loadPlans();
 </script>
 <script src="js/install.js"></script>
+<script src="js/demo-activity.js"></script>
 </body>
 </html>

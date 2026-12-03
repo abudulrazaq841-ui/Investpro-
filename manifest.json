@@ -1,15 +1,16 @@
 {
   "name": "InvestPro",
   "short_name": "InvestPro",
-  "description": "InvestPro investment dashboard",
-  "start_url": "/dashboard.html",
+  "description": "InvestPro investment platform",
+  "start_url": "/index.html",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#0b1324",
-  "theme_color": "#0b1324",
+  "background_color": "#3b82f6",
+  "theme_color": "#3b82f6",
   "icons": [
-    { "src": "images/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "images/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "images/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    { "src": "images/logo.svg", "sizes": "192x192", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "images/investpro-icon.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "images/investpro-icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "images/investpro-icon.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ]
 }
